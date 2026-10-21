@@ -65,7 +65,7 @@ export const site = {
       id: "twoWeek" as const,
       kind: "temporary" as const,
       name: "2-week pass",
-      price: "$225",
+      price: "$250",
       cadence: "",
       detail: "Two weeks of gym-hour access.",
     },
