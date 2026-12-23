@@ -38,6 +38,9 @@ function PlanCard({ plan }: { plan: Plan }) {
       <a className="button" href={site.phoneHref}>
         Call {site.phoneDisplay}
       </a>
+      <Link className="text-link" href={`/join?plan=${plan.id}`}>
+        Or ask about this online
+      </Link>
     </article>
   );
 }

@@ -1,3 +1,4 @@
+import { GlmEmbed } from "@/components/GlmEmbed";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CallToJoin } from "@/components/CallToJoin";
@@ -39,6 +40,9 @@ export default function HomePage() {
             {site.reviews.rating}★ · {site.reviews.count} {site.reviews.label}
           </p>
           <CallToJoin inverse quietSecondary note />
+          <p className="hero-alt">
+            <a href="#enquire">Or send us a note</a>
+          </p>
         </div>
       </section>
 
@@ -204,13 +208,25 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-ink ink-pause ink-close">
-        <div className="container ink-pause-inner">
-          <h2>Call. Come in. Start.</h2>
-          <p>
-            {site.phoneDisplay}. Open every day, {site.hours.access}.
-          </p>
-          <CallToJoin inverse secondary="contact" quietSecondary note />
+      <section className="section-ink ink-pause ink-close" id="enquire">
+        <div className="container split enquire-grid">
+          <div>
+            <h2>Call. Come in. Start.</h2>
+            <p>
+              {site.phoneDisplay}. Open every day, {site.hours.access}.
+            </p>
+            <CallToJoin inverse secondary="none" />
+          </div>
+          <div className="enquire-form">
+            <h3>Rather not call?</h3>
+            <p>Send a note and we’ll get back to you.</p>
+            <GlmEmbed
+              kind="form"
+              id={site.glm.websiteFormId}
+              title="Send Ajax Fitness a note"
+              light
+            />
+          </div>
         </div>
       </section>
     </>
