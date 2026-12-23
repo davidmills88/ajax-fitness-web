@@ -1,6 +1,6 @@
 # Ajax Fitness — marketing site
 
-Premium Aspen gym site for [ajaxfitness.com](https://ajaxfitness.com). Code-owned Next.js (not GoHighLevel Sites). CRM/forms stay ready for GHL; membership checkout is stubbed until the Wellyx-out flow is wired.
+Premium Aspen gym site for [ajaxfitnessaspen.com](https://ajaxfitnessaspen.com). Code-owned Next.js (not GoHighLevel Sites). CRM/forms stay ready for GHL; membership checkout is stubbed until the Wellyx-out flow is wired.
 
 ## Pages
 
@@ -35,7 +35,7 @@ Phase 1 accepts contact submissions without credentials. To forward leads:
 
 1. Copy `.env.example` to `.env.local` (or Vercel env vars).
 2. Set `GHL_PIT` to a Private Integration Token with Contacts write.
-3. Keep `GHL_LOCATION_ID=9s4QUTb46DnuhaD2NEca`.
+3. Keep `GHL_LOCATION_ID=fn6EunSxqAH2huWKKQM2`.
 4. Or set `GHL_WEBHOOK_URL` to an inbound webhook instead of the Contacts API.
 
 Do not invent or commit secrets.
@@ -44,7 +44,7 @@ Do not invent or commit secrets.
 
 1. Import this GitHub repo in Vercel (Next.js preset).
 2. Add the same env vars from `.env.example` in Project Settings → Environment Variables. Leave `GHL_PIT` empty until the token exists.
-3. Deploy. Domain cutover for ajaxfitness.com is later — preview URLs are enough for Phase 1.
+3. Deploy. Domain cutover for ajaxfitnessaspen.com is later — preview URLs are enough for Phase 1.
 
 ## Notes
 

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: {
     absolute: "Ajax Fitness | Aspen, CO",
   },
-  description: `${site.offer.headline}. ${formatNapShort()}. Member access ${site.hours.access} daily, 365 days a year — not 24/7. ${lockedPriceLine()}. Call ${site.phoneDisplay}.`,
+  description: `${site.offer.enabled ? site.offer.headline + ". " : ""}Aspen gym at ${formatNapShort()}. Member access ${site.hours.access} daily, 365 days a year — not 24/7. ${lockedPriceLine()}. Call ${site.phoneDisplay}.`,
 };
 
 export default function HomePage() {
@@ -31,7 +31,7 @@ export default function HomePage() {
         />
         <div className="hero-shade" />
         <div className="container hero-inner">
-          <MembershipOffer variant="hero" />
+          {site.offer.enabled && <MembershipOffer variant="hero" />}
           <p className="hero-meta">
             <AddressBlock inline />
             <span aria-hidden="true"> · </span>
@@ -117,7 +117,7 @@ export default function HomePage() {
           <p className="eyebrow eyebrow-light">Membership</p>
           <h2>Simple pricing. Year-round floor.</h2>
           <p>
-            {site.offer.headline}. {site.offer.sub} {offerPriceLine()}
+            {site.offer.enabled && `${site.offer.headline}. ${site.offer.sub} `}{offerPriceLine()}
           </p>
           <p>
             {site.plans.monthly.detail} Week, two-week, and one-month passes

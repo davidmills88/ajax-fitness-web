@@ -21,7 +21,7 @@ const body = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ajaxfitness.com"),
+  metadataBase: new URL("https://ajaxfitnessaspen.com"),
   title: {
     default: "Ajax Fitness | Aspen",
     template: "%s | Ajax Fitness",

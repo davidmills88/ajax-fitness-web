@@ -32,7 +32,7 @@ export async function forwardContactToGhl(payload: ContactPayload) {
       body: JSON.stringify({
         locationId,
         ...payload,
-        source: "ajaxfitness.com contact form",
+        source: "ajaxfitnessaspen.com contact form",
       }),
     });
 
@@ -60,7 +60,7 @@ export async function forwardContactToGhl(payload: ContactPayload) {
       lastName: payload.lastName,
       email: payload.email,
       phone: payload.phone,
-      source: "ajaxfitness.com contact form",
+      source: "ajaxfitnessaspen.com contact form",
       tags: ["website-contact", payload.interest.toLowerCase().replace(/\s+/g, "-")],
       notes,
     }),

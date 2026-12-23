@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://ajaxfitness.com";
+  const base = "https://ajaxfitnessaspen.com";
   const paths = [
     "",
     "/hours",

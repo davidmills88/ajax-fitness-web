@@ -15,7 +15,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Pricing",
-  description: `${site.offer.headline}. ${formatNapShort()}. ${lockedPriceLine()}. Member access ${site.hours.access} daily, 365 days a year — not 24/7. Call ${site.phoneDisplay} to join.`,
+  description: `${site.offer.enabled ? site.offer.headline + ". " : ""}Aspen gym at ${formatNapShort()}. ${lockedPriceLine()}. Member access ${site.hours.access} daily, 365 days a year — not 24/7. Call ${site.phoneDisplay} to join.`,
 };
 
 function PlanCard({ plan }: { plan: Plan }) {
@@ -49,7 +49,7 @@ export default function PricingPage() {
     <>
       <section className="section page-hero">
         <div className="container">
-          <MembershipOffer variant="page" />
+          {site.offer.enabled && <MembershipOffer variant="page" />}
 
           <div className="narrow">
             <p className="eyebrow">Pricing</p>

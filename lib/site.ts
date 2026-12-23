@@ -1,6 +1,6 @@
 export const site = {
   name: "Ajax Fitness",
-  domain: "ajaxfitness.com",
+  domain: "ajaxfitnessaspen.com",
   tagline: "Strength, recovery, and longevity in Aspen",
   description:
     "Ajax Fitness is Aspen’s premium gym at 100 Obermeyer Place, Unit 105, Aspen, CO. Members train 6:00 AM–9:00 PM daily, 365 days a year — not 24/7.",
@@ -65,7 +65,7 @@ export const site = {
       id: "twoWeek" as const,
       kind: "temporary" as const,
       name: "2-week pass",
-      price: "$225",
+      price: "$250",
       cadence: "",
       detail: "Two weeks of gym-hour access.",
     },
@@ -79,6 +79,8 @@ export const site = {
     },
   },
   offer: {
+    // Off until David approves the 6-week offer (Hub, 12/23).
+    enabled: false,
     eyebrow: "With membership",
     headline: "Free 6-week custom training program with membership",
     sub: "Included with every membership signup.",
@@ -107,7 +109,7 @@ export const site = {
       },
     ],
   },
-  ghlLocationId: "9s4QUTb46DnuhaD2NEca",
+  ghlLocationId: "fn6EunSxqAH2huWKKQM2",
   interests: [
     "Membership",
     "Temporary pass",
