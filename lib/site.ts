@@ -132,6 +132,8 @@ export const site = {
    * Gym Lead Machine embeds. Submissions land in the CRM directly, so the
    * site needs no API token and cannot lose a lead.
    */
+  /** Wellyx online purchase page for memberships and passes (David, 12/23). */
+  buyUrl: "https://online.wellyx.com/AjaxGym/AjaxGymAspen/membership",
   glm: {
     widgetBase: "https://kilo.gymleadmachine.com/widget",
     websiteFormId: "XDMbktkqIrLpJPdaqeQL",

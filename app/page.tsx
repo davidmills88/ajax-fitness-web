@@ -204,7 +204,19 @@ export default function HomePage() {
             weeks {site.plans.twoWeek.price} · 1 month{" "}
             {site.plans.oneMonth.price}
           </p>
-          <CallToJoin inverse quietSecondary />
+          <div className="button-row">
+            <a
+              className="button button-inverse"
+              href={site.buyUrl}
+              target="_blank"
+              rel="noopener"
+            >
+              Buy a pass online
+            </a>
+            <Link className="text-link-light" href="/pricing">
+              View pricing
+            </Link>
+          </div>
         </div>
       </section>
 

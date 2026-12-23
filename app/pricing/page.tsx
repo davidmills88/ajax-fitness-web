@@ -35,12 +35,12 @@ function PlanCard({ plan }: { plan: Plan }) {
           Open every day, {site.hours.access}.{site.offerEnabled && ` ${site.offer.headline}.`}
         </p>
       )}
-      <a className="button" href={site.phoneHref}>
-        Call {site.phoneDisplay}
+      <a className="button" href={site.buyUrl} target="_blank" rel="noopener">
+        Buy online
       </a>
-      <Link className="text-link" href={`/join?plan=${plan.id}`}>
-        Or ask about this online
-      </Link>
+      <a className="text-link" href={site.phoneHref}>
+        Or call {site.phoneDisplay}
+      </a>
     </article>
   );
 }
@@ -60,7 +60,7 @@ export default function PricingPage() {
               Every option includes full gym access.
             </p>
             <p className="muted">
-              Call {site.phoneDisplay} to join.
+              Buy online, or call {site.phoneDisplay}.
             </p>
           </div>
 

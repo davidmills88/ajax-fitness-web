@@ -27,9 +27,19 @@ export default async function JoinPage({ searchParams }: PageProps<"/join">) {
             {selected
               ? `${selected.price}${selected.cadence}. ${selected.detail} `
               : null}
-            The quickest way to join is a call:{" "}
-            <a href={site.phoneHref}>{site.phoneDisplay}</a>. Or send the form
-            and tell us which membership or pass you’d like.
+            You can buy online now, call{" "}
+            <a href={site.phoneHref}>{site.phoneDisplay}</a>, or send the form
+            and we’ll help you choose.
+          </p>
+          <p>
+            <a
+              className="button"
+              href={site.buyUrl}
+              target="_blank"
+              rel="noopener"
+            >
+              Buy online
+            </a>
           </p>
           <GlmEmbed
             kind="form"
