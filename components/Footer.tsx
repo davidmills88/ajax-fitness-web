@@ -36,6 +36,12 @@ export function Footer() {
             <Link href="/hours">Hours</Link>
           </p>
           <p>
+            <Link href="/visiting">Visiting Aspen</Link>
+          </p>
+          <p>
+            <Link href="/about">About</Link>
+          </p>
+          <p>
             <Link href="/recovery">Recovery</Link>
           </p>
           <p>
@@ -49,6 +55,9 @@ export function Footer() {
           </p>
           <p>
             <Link href="/contact">Contact</Link>
+          </p>
+          <p>
+            <Link href="/privacy-policy">Privacy policy</Link>
           </p>
         </div>
       </div>

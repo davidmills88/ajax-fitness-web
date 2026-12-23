@@ -71,6 +71,38 @@ export default function RecoveryPage() {
         </div>
       </section>
 
+      <section className="section section-tint">
+        <div className="container split">
+          <PlaceholderMedia
+            src="/images/sauna.jpg"
+            alt="Inside the infrared sauna at Ajax Fitness."
+            className="visit-media"
+            sizes="(max-width: 720px) 100vw, 50vw"
+          />
+          <div>
+            <p className="eyebrow">How people use it</p>
+            <h2>After training, or on its own.</h2>
+            <ol className="step-list">
+              <li>
+                <strong>Train</strong>
+                Do your session on the gym floor.
+              </li>
+              <li>
+                <strong>Cold</strong>
+                A few minutes in the plunge. It’s private, so take your time.
+              </li>
+              <li>
+                <strong>Heat</strong>
+                Finish in the infrared sauna, then head back out.
+              </li>
+            </ol>
+            <p className="muted">
+              New to cold water? Ask a coach how to start.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="section-ink ink-pause ink-close">
         <div className="container ink-pause-inner">
           <h2>See it in person.</h2>

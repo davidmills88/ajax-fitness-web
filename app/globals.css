@@ -1,4 +1,8 @@
 :root {
+  /* Brand palette from the marketing brief. Change here only. */
+  --blue: #758a99;
+  --slate: #313b4c;
+  --timber: #998475;
   --paper: #f6f5f2;
   --paper-raised: #ffffff;
   --paper-tint: #efeee9;
@@ -6,7 +10,7 @@
   --muted: #6b6b6b;
   --secondary: #3d3d3d;
   --line: #e2e0db;
-  --focus: #111111;
+  --focus: #758a99;
   --error: #8a1f1f;
   --hero-start: #2a2a2a;
   --hero-end: #0a0a0a;
@@ -324,7 +328,7 @@ a:hover {
 }
 
 .section-ink {
-  background: #111111;
+  background: var(--slate);
   color: #fff;
 }
 
@@ -361,7 +365,7 @@ a:hover {
 .editorial-split {
   display: grid;
   min-height: min(78vh, 46rem);
-  background: #111;
+  background: var(--slate);
   color: #fff;
 }
 
@@ -1268,5 +1272,92 @@ a:focus-visible {
 
   body {
     padding-bottom: 4.5rem;
+  }
+}
+
+.trainer-card {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.trainer-card img {
+  width: 100%;
+  max-width: 22rem;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+@media (min-width: 720px) {
+  .trainer-card {
+    grid-template-columns: 13.5rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .pass-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.pass-grid {
+  margin-bottom: 1.5rem;
+}
+
+.eyebrow {
+  color: var(--timber);
+}
+
+.eyebrow-light {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.site-footer {
+  border-top: 3px solid var(--blue);
+}
+
+.price,
+.stars {
+  color: var(--slate);
+}
+
+.legal h2 {
+  font-size: 1.25rem;
+  margin: 2.2rem 0 0.6rem;
+}
+
+.legal p,
+.legal li {
+  color: var(--secondary);
+  margin-bottom: 0.9rem;
+}
+
+.legal ul {
+  padding-left: 1.2rem;
+}
+
+.about-grid {
+  align-items: start;
+  gap: 3rem;
+}
+
+.about-grid p {
+  margin-bottom: 1rem;
+}
+
+.about-photo img,
+.coach-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.coach-card img {
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 960px) {
+  .card-grid.card-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

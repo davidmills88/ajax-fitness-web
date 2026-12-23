@@ -2,7 +2,6 @@ import type { NextConfig } from "next";
 
 /** Old WordPress addresses, from the live site's sitemap (12/23/2026). */
 const oldPages: Record<string, string> = {
-  "/about": "/personal-training#trainers",
   "/get-a-membership": "/pricing",
   "/drop-in": "/pricing",
   "/always-open": "/hours",

@@ -188,8 +188,8 @@ export function formatNapShort() {
 
 export const nav = [
   { href: "/", label: "Home" },
-  { href: "/hours", label: "Hours" },
   { href: "/pricing", label: "Pricing" },
+  { href: "/visiting", label: "Visiting" },
   { href: "/recovery", label: "Recovery" },
   { href: "/personal-training", label: "Personal Training" },
   { href: "/contact", label: "Contact" },

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CallToJoin } from "@/components/CallToJoin";
@@ -169,12 +170,21 @@ export default function PersonalTrainingPage() {
           </p>
           <ul className="trainer-notes">
             {trainers.map((trainer) => (
-              <li key={trainer.name}>
-                <strong>{trainer.name}</strong>
-                <span className="muted">{trainer.role}</span>
-                {trainer.paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
+              <li key={trainer.name} className="trainer-card">
+                <Image
+                  src={trainer.photo}
+                  alt={`${trainer.name}, ${trainer.role.toLowerCase()} at Ajax Fitness`}
+                  width={390}
+                  height={300}
+                  sizes="(max-width: 720px) 100vw, 220px"
+                />
+                <div>
+                  <strong>{trainer.name}</strong>
+                  <span className="muted">{trainer.role}</span>
+                  {trainer.paragraphs.map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
+                  ))}
+                </div>
               </li>
             ))}
           </ul>

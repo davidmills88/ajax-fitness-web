@@ -213,8 +213,8 @@ export default function HomePage() {
             >
               Buy a pass online
             </a>
-            <Link className="text-link-light" href="/pricing">
-              View pricing
+            <Link className="text-link-light" href="/visiting">
+              More for visitors
             </Link>
           </div>
         </div>
