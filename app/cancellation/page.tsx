@@ -22,6 +22,7 @@ export default function CancellationPage() {
           kind="form"
           id={site.glm.cancellationFormId}
           title="Cancel an Ajax Fitness membership"
+          height={1100}
         />
       </div>
     </section>

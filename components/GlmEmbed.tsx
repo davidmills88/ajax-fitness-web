@@ -7,7 +7,7 @@ type GlmEmbedProps = {
   height?: number;
 };
 
-export function GlmEmbed({ kind, id, title, height = 640 }: GlmEmbedProps) {
+export function GlmEmbed({ kind, id, title, height = 600 }: GlmEmbedProps) {
   const src = `${site.glm.widgetBase}/${kind}/${id}`;
 
   return (
