@@ -1,38 +1,43 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { JoinCheckout } from "@/components/JoinCheckout";
+import { GlmEmbed } from "@/components/GlmEmbed";
 import { allPlanIds, site, type PlanId } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Join",
-  description:
-    "Choose an Ajax Fitness plan. Online join is coming soon; call (970) 670-8974 to join today.",
+  description: `Join Ajax Fitness in Aspen. Memberships and day, week, or month passes. Call ${site.phoneDisplay} or send us a note.`,
 };
 
-const plans = new Set<PlanId>(allPlanIds);
+const planIds = new Set<PlanId>(allPlanIds);
 
-export default async function JoinPage({
-  searchParams,
-}: PageProps<"/join">) {
-  const params = await searchParams;
-  const requested = typeof params.plan === "string" ? params.plan : "";
-  const initialPlan = plans.has(requested as PlanId)
-    ? (requested as PlanId)
-    : undefined;
+export default async function JoinPage({ searchParams }: PageProps<"/join">) {
+  const { plan } = await searchParams;
+  const selected =
+    typeof plan === "string" && planIds.has(plan as PlanId)
+      ? site.plans[plan as PlanId]
+      : undefined;
 
   return (
     <section className="section page-hero">
       <div className="container split">
         <div className="narrow">
           <p className="eyebrow">Join Ajax Fitness</p>
-          <h1>Choose a plan</h1>
+          <h1>{selected ? selected.name : "Let’s get you started"}</h1>
           <p className="lede">
-            Online join is coming soon. To join now, call{" "}
-            <a href={site.phoneHref}>{site.phoneDisplay}</a>.
+            {selected
+              ? `${selected.price}${selected.cadence}. ${selected.detail} `
+              : null}
+            The quickest way to join is a call:{" "}
+            <a href={site.phoneHref}>{site.phoneDisplay}</a>. Or send the form
+            and tell us which membership or pass you’d like.
           </p>
-          <JoinCheckout initialPlan={initialPlan} />
+          <GlmEmbed
+            kind="form"
+            id={site.glm.websiteFormId}
+            title="Join Ajax Fitness"
+          />
           <p>
-            Questions? <Link href="/contact">Contact us</Link> or{" "}
+            <Link href="/pricing">See all prices</Link> or{" "}
             <Link href="/tour">request a walkthrough</Link>.
           </p>
         </div>

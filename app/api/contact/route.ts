@@ -49,12 +49,10 @@ export async function POST(request: Request) {
   const payload = { firstName, lastName, email, phone, interest, message };
 
   if (!isGhlConfigured()) {
-    console.info("[contact] GHL not configured; accepting stub lead", {
-      email,
-      interest,
-      locationId: process.env.GHL_LOCATION_ID || site.ghlLocationId,
-    });
-    return NextResponse.json({ ok: true, forwarded: false });
+    return NextResponse.json(
+      { error: `We couldn’t send that. Please call ${site.phoneDisplay}.` },
+      { status: 503 },
+    );
   }
 
   try {

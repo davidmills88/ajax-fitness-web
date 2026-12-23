@@ -50,8 +50,10 @@ export async function POST(request: Request) {
   const payload = { firstName, lastName, email, phone, interest: "Tour", message };
 
   if (!isGhlConfigured()) {
-    console.info("[tour] GHL not configured; accepting stub lead", { email, date, time });
-    return NextResponse.json({ ok: true, forwarded: false });
+    return NextResponse.json(
+      { error: `We couldn’t send that. Please call ${site.phoneDisplay}.` },
+      { status: 503 },
+    );
   }
 
   try {

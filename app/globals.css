@@ -1202,3 +1202,14 @@ a:focus-visible {
     min-height: 100%;
   }
 }
+
+.glm-embed {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.glm-embed iframe {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--paper-raised);
+}

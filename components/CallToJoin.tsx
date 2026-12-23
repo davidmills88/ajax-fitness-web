@@ -42,7 +42,7 @@ export function CallToJoin({
       </div>
       {note ? (
         <p className={inverse ? "cta-note cta-note-light" : "cta-note"}>
-          We’ll pick up during gym hours. No pressure.
+          Questions welcome. No pressure.
         </p>
       ) : null}
     </div>

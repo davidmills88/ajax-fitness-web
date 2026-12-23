@@ -159,7 +159,7 @@ export default function PersonalTrainingPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section id="trainers" className="section">
         <div className="container narrow">
           <p className="eyebrow">The trainers</p>
           <h2>Your coaches.</h2>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AddressBlock } from "@/components/AddressBlock";
-import { ContactForm } from "@/components/ContactForm";
+import { GlmEmbed } from "@/components/GlmEmbed";
 import { PlaceholderMedia } from "@/components/PlaceholderMedia";
 import { placeholders } from "@/lib/placeholders";
 import { formatFullAddress, site } from "@/lib/site";
@@ -23,7 +23,11 @@ export default function ContactPage() {
             Questions about membership, a visitor pass, coaching, or anything
             else? Send a note, or call {site.phoneDisplay}.
           </p>
-          <ContactForm />
+          <GlmEmbed
+            kind="form"
+            id={site.glm.websiteFormId}
+            title="Contact Ajax Fitness"
+          />
         </div>
         <aside className="visit-stack">
           <PlaceholderMedia

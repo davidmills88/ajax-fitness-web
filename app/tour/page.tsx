@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { TourForm } from "@/components/TourForm";
+import { GlmEmbed } from "@/components/GlmEmbed";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Request a walkthrough",
   description:
-    "Come for a walkthrough of Ajax Fitness in Aspen. See the floor during gym hours, 6:00 AM–9:00 PM daily. Call (970) 670-8974 or request a time.",
+    "Come for a walkthrough of Ajax Fitness in Aspen. See the floor and meet the team. Call (970) 670-8974 or request a time.",
 };
 
 export default function TourPage() {
@@ -18,10 +18,22 @@ export default function TourPage() {
           <h1>Come for a walkthrough</h1>
           <p className="lede">
             See the gym, meet the team, and decide if Ajax fits. Fastest is a
-            call: <a href={site.phoneHref}>{site.phoneDisplay}</a>. Or send a
-            time below and we’ll call you back to confirm.
+            call: <a href={site.phoneHref}>{site.phoneDisplay}</a>. Or send the form below with a day and time that suits, and we’ll get back to you to confirm.
           </p>
-          <TourForm />
+          {site.glm.tourCalendarEnabled ? (
+            <GlmEmbed
+              kind="booking"
+              id={site.glm.tourCalendarId}
+              title="Book a walkthrough"
+              height={760}
+            />
+          ) : (
+            <GlmEmbed
+              kind="form"
+              id={site.glm.websiteFormId}
+              title="Request a walkthrough"
+            />
+          )}
           <p>
             Looking at membership instead? <Link href="/pricing">See pricing</Link>
             .

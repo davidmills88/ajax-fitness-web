@@ -41,7 +41,7 @@ export const site = {
       id: "annual" as const,
       kind: "membership" as const,
       name: "Annual membership",
-      price: "$2100",
+      price: "$2,100",
       cadence: "/year",
       detail: "Paid once. The best value if you’re here year-round.",
     },
@@ -128,6 +128,22 @@ export const site = {
     ],
   },
   ghlLocationId: "fn6EunSxqAH2huWKKQM2",
+  /**
+   * Gym Lead Machine embeds. Submissions land in the CRM directly, so the
+   * site needs no API token and cannot lose a lead.
+   */
+  glm: {
+    widgetBase: "https://kilo.gymleadmachine.com/widget",
+    websiteFormId: "XDMbktkqIrLpJPdaqeQL",
+    ptFormId: "NuP2TeESwrGT1cMVlGdZ",
+    cancellationFormId: "EKSpoOPHFIx3V2HcuzLl",
+    tourCalendarId: "8YBLBxK3ZiuBTVgKH7j4",
+    /**
+     * Off until the calendar's hours match staffed hours: today it
+     * auto-confirms 7 AM-7 PM slots, holidays included.
+     */
+    tourCalendarEnabled: false as boolean,
+  },
   interests: [
     "Membership",
     "Temporary pass",
