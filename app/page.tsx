@@ -188,7 +188,7 @@ export default function HomePage() {
 
       <section className="photo-band photo-band-tall">
           <PlaceholderMedia
-            src={placeholders.photoBand}
+            src={placeholders.turfRig}
             className="photo-band-media"
             sizes="100vw"
           />
