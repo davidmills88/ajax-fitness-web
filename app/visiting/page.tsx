@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GlmEmbed } from "@/components/GlmEmbed";
+import { GymGallery } from "@/components/GymGallery";
 import { PlaceholderMedia } from "@/components/PlaceholderMedia";
 import { placeholders } from "@/lib/placeholders";
 import { formatNapShort, site, temporaryPasses } from "@/lib/site";
@@ -130,51 +131,7 @@ export default function VisitingPage() {
         </div>
       </section>
 
-      <section className="section gallery-section">
-        <div className="container">
-          <p className="eyebrow">Take a look</p>
-          <h2>The gym, before you get here.</h2>
-          <div className="photo-grid">
-            <PlaceholderMedia
-              src={placeholders.hero}
-              className="photo-grid-wide"
-              sizes="(max-width: 720px) 100vw, 50vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.dumbbells}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.hours}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.equipmentWall}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.sauna}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.racksLifting}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.turfRig}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.deadlift}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.bands}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-          </div>
-        </div>
-      </section>
+      <GymGallery />
 
       <section className="section section-tint">
         <div className="container split">

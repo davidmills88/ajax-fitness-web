@@ -1,4 +1,5 @@
 import { GlmEmbed } from "@/components/GlmEmbed";
+import { GymGallery } from "@/components/GymGallery";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CallToJoin } from "@/components/CallToJoin";
@@ -146,6 +147,20 @@ export default function HomePage() {
           sizes="(max-width: 900px) 100vw, 58vw"
         />
       </section>
+
+      <GymGallery
+        photos={[
+          placeholders.hero,
+          placeholders.dumbbells,
+          placeholders.hours,
+          placeholders.equipmentWall,
+          placeholders.sauna,
+          placeholders.racksLifting,
+          placeholders.heavyBag,
+          placeholders.visit,
+          placeholders.bands,
+        ]}
+      />
 
       <section className="section section-tint">
         <div className="container split editorial-plan">
