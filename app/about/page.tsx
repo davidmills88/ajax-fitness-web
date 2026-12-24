@@ -84,7 +84,7 @@ export default function AboutPage() {
       <section className="section">
         <div className="container split">
           <PlaceholderMedia
-            src={placeholders.pricingSpacious}
+            src={placeholders.rigSession}
             className="visit-media"
             sizes="(max-width: 720px) 100vw, 50vw"
           />

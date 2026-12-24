@@ -20,6 +20,14 @@ export const placeholders = {
   bands: "/images/bands.jpg",
   coachingFloor: "/images/coaching-floor.jpg",
   heavyBag: "/images/heavy-bag.jpg",
+  deadlift: "/images/deadlift-smile.jpg",
+  trxCoach: "/images/trx-member-coach.jpg",
+  bandPress: "/images/band-press.jpg",
+  racksLifting: "/images/racks-lifting.jpg",
+  rigSession: "/images/rig-session.jpg",
+  stretching: "/images/stretching.jpg",
+  equipmentWall: "/images/equipment-wall.jpg",
+  monkeyBars: "/images/monkey-bars.jpg",
 } as const;
 
 export type PhotoId = keyof typeof placeholders;
@@ -46,6 +54,14 @@ export const photoAlt: Record<PhotoId, string> = {
   bands: "Resistance bands hanging on the rig, with the aspen mural behind.",
   coachingFloor: "A coach working with a client on the gym floor.",
   heavyBag: "Heavy bag beside the kettlebell and slam ball rack.",
+  deadlift: "Member smiling at the bottom of a deadlift on the lifting platform.",
+  trxCoach: "Older member laughing while using TRX straps beside a coach.",
+  bandPress: "Member doing a resistance-band press in front of the birch mural.",
+  racksLifting: "Two members lifting at the squat racks under the ski mural.",
+  rigSession: "Members training under the rig while a coach watches.",
+  stretching: "Two members stretching and foam rolling on mats.",
+  equipmentWall: "Kettlebells, bands and a heavy bag against the birch mural.",
+  monkeyBars: "Member hanging from the monkey bars on the rig.",
 };
 
 export function altForSrc(src: string) {

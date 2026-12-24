@@ -72,7 +72,7 @@ export default function HomePage() {
           <div className="card-grid feature-grid">
             <article className="feature-card pillar-card">
               <PlaceholderMedia
-                src={placeholders.visit}
+                src={placeholders.deadlift}
                 className="card-media pillar-media"
                 sizes="(max-width: 900px) 100vw, 33vw"
               />
@@ -169,7 +169,7 @@ export default function HomePage() {
             <CallToJoin note />
           </div>
           <PlaceholderMedia
-            src={placeholders.pricingSpacious}
+            src={placeholders.trxCoach}
             className="visit-media plan-media"
             sizes="(max-width: 720px) 100vw, 50vw"
           />

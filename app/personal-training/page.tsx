@@ -106,7 +106,7 @@ export default function PersonalTrainingPage() {
       <section className="section">
         <div className="container split">
           <PlaceholderMedia
-            src={placeholders.longevityAlt}
+            src={placeholders.bandPress}
             className="visit-media"
             sizes="(max-width: 720px) 100vw, 50vw"
           />

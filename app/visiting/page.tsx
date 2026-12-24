@@ -156,6 +156,22 @@ export default function VisitingPage() {
               src={placeholders.sauna}
               sizes="(max-width: 720px) 50vw, 33vw"
             />
+            <PlaceholderMedia
+              src={placeholders.racksLifting}
+              sizes="(max-width: 720px) 50vw, 25vw"
+            />
+            <PlaceholderMedia
+              src={placeholders.stretching}
+              sizes="(max-width: 720px) 50vw, 25vw"
+            />
+            <PlaceholderMedia
+              src={placeholders.equipmentWall}
+              sizes="(max-width: 720px) 50vw, 25vw"
+            />
+            <PlaceholderMedia
+              src={placeholders.monkeyBars}
+              sizes="(max-width: 720px) 50vw, 25vw"
+            />
           </div>
         </div>
       </section>
