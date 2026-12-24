@@ -136,40 +136,40 @@ export default function VisitingPage() {
           <h2>The gym, before you get here.</h2>
           <div className="photo-grid">
             <PlaceholderMedia
-              src={placeholders.pricingSpacious}
+              src={placeholders.hero}
               className="photo-grid-wide"
-              sizes="(max-width: 720px) 100vw, 66vw"
+              sizes="(max-width: 720px) 100vw, 50vw"
             />
             <PlaceholderMedia
               src={placeholders.dumbbells}
-              sizes="(max-width: 720px) 50vw, 33vw"
+              sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
-              src={placeholders.bands}
-              sizes="(max-width: 720px) 50vw, 33vw"
+              src={placeholders.hours}
+              sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
-              src={placeholders.turfRig}
-              sizes="(max-width: 720px) 50vw, 33vw"
+              src={placeholders.pricing}
+              sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
               src={placeholders.sauna}
-              sizes="(max-width: 720px) 50vw, 33vw"
+              sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
               src={placeholders.racksLifting}
               sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
+              src={placeholders.visit}
+              sizes="(max-width: 720px) 50vw, 25vw"
+            />
+            <PlaceholderMedia
+              src={placeholders.deadlift}
+              sizes="(max-width: 720px) 50vw, 25vw"
+            />
+            <PlaceholderMedia
               src={placeholders.stretching}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.equipmentWall}
-              sizes="(max-width: 720px) 50vw, 25vw"
-            />
-            <PlaceholderMedia
-              src={placeholders.monkeyBars}
               sizes="(max-width: 720px) 50vw, 25vw"
             />
           </div>

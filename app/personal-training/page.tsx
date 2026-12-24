@@ -17,7 +17,7 @@ export default function PersonalTrainingPage() {
     <>
       <section className="hero">
         <PlaceholderMedia
-          src={placeholders.strengthPortrait}
+          src={placeholders.bandPress}
           className="hero-media hero-media-face"
           sizes="100vw"
           preload
@@ -106,7 +106,7 @@ export default function PersonalTrainingPage() {
       <section className="section">
         <div className="container split">
           <PlaceholderMedia
-            src={placeholders.bandPress}
+            src={placeholders.coachingFloor}
             className="visit-media"
             sizes="(max-width: 720px) 100vw, 50vw"
           />

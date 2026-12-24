@@ -107,7 +107,7 @@ export default function PricingPage() {
       <section className="section section-tint">
         <div className="container split visit-split">
           <PlaceholderMedia
-            src={placeholders.pricingSpacious}
+            src={placeholders.racksLifting}
             className="visit-media"
             sizes="(max-width: 720px) 100vw, 50vw"
           />

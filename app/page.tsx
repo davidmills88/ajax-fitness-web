@@ -20,8 +20,8 @@ export default function HomePage() {
     <>
       <section className="hero hero-canvas">
         <PlaceholderMedia
-          src={placeholders.strength}
-          className="hero-media hero-media-top"
+          src={placeholders.muralGym}
+          className="hero-media"
           sizes="100vw"
           preload
         />
@@ -89,7 +89,7 @@ export default function HomePage() {
               className="feature-card pillar-card pillar-link"
             >
               <PlaceholderMedia
-                src={placeholders.ptExtra}
+                src={placeholders.coachDumbbell}
                 className="card-media pillar-media"
                 sizes="(max-width: 900px) 100vw, 33vw"
               />
@@ -169,7 +169,7 @@ export default function HomePage() {
             <CallToJoin note />
           </div>
           <PlaceholderMedia
-            src={placeholders.trxCoach}
+            src={placeholders.pricing}
             className="visit-media plan-media"
             sizes="(max-width: 720px) 100vw, 50vw"
           />
