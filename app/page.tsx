@@ -89,7 +89,7 @@ export default function HomePage() {
               className="feature-card pillar-card pillar-link"
             >
               <PlaceholderMedia
-                src={placeholders.coachDumbbell}
+                src={placeholders.longevityAlt}
                 className="card-media pillar-media"
                 sizes="(max-width: 900px) 100vw, 33vw"
               />
