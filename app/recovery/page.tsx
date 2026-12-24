@@ -74,8 +74,7 @@ export default function RecoveryPage() {
       <section className="section section-tint">
         <div className="container split">
           <PlaceholderMedia
-            src="/images/sauna.jpg"
-            alt="Inside the infrared sauna at Ajax Fitness."
+            src={placeholders.sauna}
             className="visit-media"
             sizes="(max-width: 720px) 100vw, 50vw"
           />

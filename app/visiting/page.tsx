@@ -28,7 +28,7 @@ export default function VisitingPage() {
     <>
       <section className="hero hero-sparse">
         <PlaceholderMedia
-          src={placeholders.pricingSpacious}
+          src={placeholders.mural}
           className="hero-media"
           sizes="100vw"
           preload
@@ -90,21 +90,36 @@ export default function VisitingPage() {
         <div className="container">
           <h2>What you’ll find.</h2>
           <div className="card-grid card-grid-3">
-            <article className="card">
+            <article className="card card-photo">
+              <PlaceholderMedia
+                src={placeholders.racks}
+                className="card-media"
+                sizes="(max-width: 960px) 100vw, 33vw"
+              />
               <h3>A real gym</h3>
               <p>
                 Racks, free weights, machines, and cardio, with room to move.
                 Bring your own program and get your work done.
               </p>
             </article>
-            <article className="card">
+            <article className="card card-photo">
+              <PlaceholderMedia
+                src={placeholders.recovery}
+                className="card-media"
+                sizes="(max-width: 960px) 100vw, 33vw"
+              />
               <h3>Cold plunge and sauna</h3>
               <p>
                 A private cold plunge and an infrared sauna, a few steps from
                 the gym floor. <Link href="/recovery">See recovery</Link>.
               </p>
             </article>
-            <article className="card">
+            <article className="card card-photo">
+              <PlaceholderMedia
+                src={placeholders.coachingFloor}
+                className="card-media"
+                sizes="(max-width: 960px) 100vw, 33vw"
+              />
               <h3>A coach, if you want one</h3>
               <p>
                 One-to-one sessions while you’re in town.{" "}
@@ -115,7 +130,37 @@ export default function VisitingPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section gallery-section">
+        <div className="container">
+          <p className="eyebrow">Take a look</p>
+          <h2>The gym, before you get here.</h2>
+          <div className="photo-grid">
+            <PlaceholderMedia
+              src={placeholders.pricingSpacious}
+              className="photo-grid-wide"
+              sizes="(max-width: 720px) 100vw, 66vw"
+            />
+            <PlaceholderMedia
+              src={placeholders.dumbbells}
+              sizes="(max-width: 720px) 50vw, 33vw"
+            />
+            <PlaceholderMedia
+              src={placeholders.bands}
+              sizes="(max-width: 720px) 50vw, 33vw"
+            />
+            <PlaceholderMedia
+              src={placeholders.turfRig}
+              sizes="(max-width: 720px) 50vw, 33vw"
+            />
+            <PlaceholderMedia
+              src={placeholders.sauna}
+              sizes="(max-width: 720px) 50vw, 33vw"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-tint">
         <div className="container split">
           <PlaceholderMedia
             src={placeholders.visit}
