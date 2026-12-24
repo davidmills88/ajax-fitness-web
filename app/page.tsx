@@ -46,7 +46,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-ink ink-pause">
+      <section className="section-ink ink-pause ink-light">
         <div className="container ink-pause-inner">
           <h2>Strength is the thing you keep.</h2>
           <p>
@@ -89,8 +89,8 @@ export default function HomePage() {
               className="feature-card pillar-card pillar-link"
             >
               <PlaceholderMedia
-                src={placeholders.longevityAlt}
-                className="card-media pillar-media"
+                src={placeholders.stretching}
+                className="card-media pillar-media media-right"
                 sizes="(max-width: 900px) 100vw, 33vw"
               />
               <div className="card-body">
@@ -122,9 +122,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="editorial-split">
+      <section className="editorial-split split-light">
         <div className="editorial-split-copy">
-          <p className="eyebrow eyebrow-light">Know where you stand</p>
+          <p className="eyebrow">Know where you stand</p>
           <h2>
             Measure it.
             <br />
@@ -136,7 +136,7 @@ export default function HomePage() {
             rep by rep. Check in every few months and see what’s actually
             changing.
           </p>
-          <a className="button button-ghost" href={site.phoneHref}>
+          <a className="button" href={site.phoneHref}>
             Call {site.phoneDisplay}
           </a>
         </div>

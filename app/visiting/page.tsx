@@ -161,7 +161,7 @@ export default function VisitingPage() {
               sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
-              src={placeholders.visit}
+              src={placeholders.turfRig}
               sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
