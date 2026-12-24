@@ -28,7 +28,7 @@ export default function VisitingPage() {
     <>
       <section className="hero hero-sparse">
         <PlaceholderMedia
-          src={placeholders.mural}
+          src={placeholders.pricing}
           className="hero-media"
           sizes="100vw"
           preload
@@ -116,7 +116,7 @@ export default function VisitingPage() {
             </article>
             <article className="card card-photo">
               <PlaceholderMedia
-                src={placeholders.coachingFloor}
+                src={placeholders.stretching}
                 className="card-media"
                 sizes="(max-width: 960px) 100vw, 33vw"
               />
@@ -149,7 +149,7 @@ export default function VisitingPage() {
               sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
-              src={placeholders.pricing}
+              src={placeholders.equipmentWall}
               sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
@@ -169,7 +169,7 @@ export default function VisitingPage() {
               sizes="(max-width: 720px) 50vw, 25vw"
             />
             <PlaceholderMedia
-              src={placeholders.stretching}
+              src={placeholders.bands}
               sizes="(max-width: 720px) 50vw, 25vw"
             />
           </div>
