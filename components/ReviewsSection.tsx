@@ -1,14 +1,24 @@
 import { site } from "@/lib/site";
 
-export function ReviewsSection() {
+export function ReviewsSection({
+  heading = "What members say.",
+  only,
+}: {
+  heading?: string;
+  /** Show only the reviews from these reviewers. */
+  only?: string[];
+} = {}) {
   const { reviews } = site;
+  const quotes = only
+    ? reviews.quotes.filter((review) => only.includes(review.name))
+    : reviews.quotes;
 
   return (
     <section className="section" aria-labelledby="reviews-heading">
       <div className="container">
         <div className="reviews-intro">
           <p className="eyebrow">{reviews.label}</p>
-          <h2 id="reviews-heading">What members say.</h2>
+          <h2 id="reviews-heading">{heading}</h2>
           <p
             className="reviews-aggregate"
             aria-label={`${reviews.rating} out of 5 from ${reviews.count} ${reviews.label}`}
@@ -23,7 +33,7 @@ export function ReviewsSection() {
           </p>
         </div>
         <div className="card-grid reviews-grid">
-          {reviews.quotes.map((review) => (
+          {quotes.map((review) => (
             <figure key={review.name} className="card review-card">
               <blockquote>
                 <p>“{review.text}”</p>

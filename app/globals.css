@@ -1481,3 +1481,80 @@ a:focus-visible {
 .media-frame.media-right img {
   object-position: 92% 50%;
 }
+
+/* Personal training page */
+.trainer-notes h3 {
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+
+.check-list {
+  list-style: none;
+  display: grid;
+  gap: 0.9rem;
+  margin: 1.2rem 0 1.6rem;
+  padding: 0;
+}
+
+.check-list li {
+  padding-left: 1.1rem;
+  border-left: 2px solid var(--blue);
+}
+
+.faq-list {
+  margin-top: 1.6rem;
+  border-top: 1px solid var(--line);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+  padding: 1.1rem 0;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  content: "–";
+}
+
+.faq-item h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.faq-item p {
+  margin: 0.8rem 0 0;
+  color: var(--secondary);
+  max-width: 40rem;
+}
+
+.enquire-nap {
+  margin-top: 1.8rem;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.95rem;
+}
+
+.enquire-nap a {
+  color: #fff;
+}
