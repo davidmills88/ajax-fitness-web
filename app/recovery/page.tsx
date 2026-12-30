@@ -5,7 +5,8 @@ import { placeholders } from "@/lib/placeholders";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Recovery",
+  alternates: { canonical: "/recovery" },
+  title: "Sauna & Cold Plunge in Aspen",
   description: `Private cold plunge and infrared sauna at Ajax Fitness in Aspen, included with membership. Open daily ${site.hours.access}. Call ${site.phoneDisplay}.`,
 };
 

@@ -10,8 +10,9 @@ import { placeholders } from "@/lib/placeholders";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: {
-    absolute: "Ajax Fitness | Aspen, CO",
+    absolute: "Gym in Aspen, CO | Ajax Fitness: Memberships & Day Passes",
   },
   description: `A full gym in Aspen, open to everyone. Memberships and day, week, or month passes, one-to-one coaching, cold plunge and sauna. Open daily ${site.hours.access}.`,
 };
@@ -29,6 +30,7 @@ export default function HomePage() {
         <div className="hero-shade" />
         <div className="container hero-inner">
           <h1>
+            <span className="hero-kicker">Gym in Aspen, Colorado</span>
             Stay strong for the mountain.
             <span className="hero-life">And for life.</span>
           </h1>

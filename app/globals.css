@@ -1558,3 +1558,21 @@ a:focus-visible {
 .enquire-nap a {
   color: #fff;
 }
+
+.hero-kicker {
+  display: block;
+  font-family: var(--font-sans), Inter, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.82);
+  margin-bottom: 1rem;
+  text-shadow: none;
+}
+
+h1.h1-compact {
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  max-width: 22ch;
+}

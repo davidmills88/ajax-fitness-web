@@ -4,6 +4,7 @@ import { GlmEmbed } from "@/components/GlmEmbed";
 import { allPlanIds, site, type PlanId } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/join" },
   title: "Join",
   description: `Join Ajax Fitness in Aspen. Memberships and day, week, or month passes. Call ${site.phoneDisplay} or send us a note.`,
 };

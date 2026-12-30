@@ -3,6 +3,7 @@ import { privacyPolicy } from "@/lib/privacy";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy-policy" },
   title: "Privacy policy",
   description: "How Ajax Fitness collects, uses, and protects your information.",
 };

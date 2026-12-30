@@ -5,7 +5,8 @@ import { placeholders } from "@/lib/placeholders";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Hours",
+  alternates: { canonical: "/hours" },
+  title: "Hours & Location, Aspen Gym",
   description: `Ajax Fitness in Aspen is open ${site.hours.access} every day, 365 days a year. Front desk hours may differ.`,
 };
 

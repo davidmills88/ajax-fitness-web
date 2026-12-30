@@ -7,7 +7,8 @@ import { placeholders } from "@/lib/placeholders";
 import { formatFullAddress, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact",
+  alternates: { canonical: "/contact" },
+  title: "Contact Our Aspen Gym",
   description:
     "Contact Ajax Fitness in Aspen about membership, a visitor pass, personal training, or a walkthrough.",
 };

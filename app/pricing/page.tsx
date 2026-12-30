@@ -11,7 +11,8 @@ import {
 } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Pricing",
+  alternates: { canonical: "/pricing" },
+  title: "Gym Membership & Day Pass Prices in Aspen",
   description: `Ajax Fitness pricing: Monthly ${site.plans.monthly.price}, Annual ${site.plans.annual.price}, Day ${site.plans.day.price}, Week ${site.plans.week.price}, 2 weeks ${site.plans.twoWeek.price}, 1 month ${site.plans.oneMonth.price}.${site.offerEnabled ? ` ${site.offer.headline}.` : ""} Open daily ${site.hours.access}.`,
 };
 
@@ -54,7 +55,7 @@ export default function PricingPage() {
 
           <div className="narrow">
             <p className="eyebrow">Pricing</p>
-            <h2>Memberships and passes</h2>
+            <h1 className="h1-compact">Gym memberships and passes in Aspen</h1>
             <p className="lede">
               Join for the year, or train with us by the day, week, or month.
               Every option includes full gym access.

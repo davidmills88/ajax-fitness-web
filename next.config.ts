@@ -17,16 +17,16 @@ const oldPages: Record<string, string> = {
   // Old blog posts: no blog on the new site yet.
   "/blog": "/",
   "/the-power-of-the-quiet-season": "/",
-  "/bridging-the-gap-why-small-group-strength-training-is-the-future-for-women": "/",
-  "/progressive-overload-simplified-how-women-actually-get-stronger": "/",
-  "/from-cardio-queens-to-confident-lifters-the-shift-in-womens-fitness": "/",
-  "/beyond-aesthetics-how-strength-training-rewrites-womens-hormonal-story": "/",
-  "/training-for-longevity-how-exercise-can-lower-your-biological-age": "/",
-  "/why-strength-isnt-just-for-men-5-reasons-every-woman-should-lift-weights": "/",
+  "/bridging-the-gap-why-small-group-strength-training-is-the-future-for-women": "/personal-training",
+  "/progressive-overload-simplified-how-women-actually-get-stronger": "/personal-training",
+  "/from-cardio-queens-to-confident-lifters-the-shift-in-womens-fitness": "/personal-training",
+  "/beyond-aesthetics-how-strength-training-rewrites-womens-hormonal-story": "/personal-training",
+  "/training-for-longevity-how-exercise-can-lower-your-biological-age": "/personal-training",
+  "/why-strength-isnt-just-for-men-5-reasons-every-woman-should-lift-weights": "/personal-training",
   "/i-thought-i-was-healthy-until-my-blood-test-said-otherwise": "/",
   "/the-mouse-utopia-when-comfort-destroys-a-society": "/",
   "/10-outdoor-workouts-in-aspen-youll-actually-look-forward-to": "/",
-  "/how-to-choose-a-personal-trainer-in-aspen": "/",
+  "/how-to-choose-a-personal-trainer-in-aspen": "/personal-training",
 };
 
 const nextConfig: NextConfig = {

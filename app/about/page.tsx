@@ -8,7 +8,8 @@ import { site } from "@/lib/site";
 import { trainers } from "@/lib/trainers";
 
 export const metadata: Metadata = {
-  title: "About",
+  alternates: { canonical: "/about" },
+  title: "About Our Aspen Gym & Coaches",
   description:
     "Ajax Fitness was founded in Aspen by David and Danielle Mills. Meet the founders and the coaches.",
 };

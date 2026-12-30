@@ -12,12 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/recovery",
     "/personal-training",
     "/contact",
-    "/join",
     "/tour",
   ];
 
   return paths.map((path) => ({
     url: `${base}${path}`,
+    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: path === "" ? 1 : 0.7,
   }));

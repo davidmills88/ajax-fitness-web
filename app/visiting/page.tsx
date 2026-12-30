@@ -7,7 +7,8 @@ import { placeholders } from "@/lib/placeholders";
 import { formatNapShort, site, temporaryPasses } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Visiting Aspen",
+  alternates: { canonical: "/visiting" },
+  title: "Aspen Gym Day Pass & Week Pass for Visitors",
   description: `A full gym for your time in Aspen. Day pass ${site.plans.day.price}, week ${site.plans.week.price}, two weeks ${site.plans.twoWeek.price}, one month ${site.plans.oneMonth.price}. Open every day, ${site.hours.access}. Buy online or call ${site.phoneDisplay}.`,
 };
 

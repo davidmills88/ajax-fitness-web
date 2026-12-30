@@ -4,6 +4,7 @@ import { Inter, Inter_Tight } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { MobileCta } from "@/components/MobileCta";
+import { isLiveSite } from "@/lib/live";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -30,11 +31,12 @@ export const metadata: Metadata = {
   },
   description: site.description,
   openGraph: {
-    title: "Ajax Fitness | Aspen",
-    description: site.description,
+    siteName: "Ajax Fitness",
+    images: ["/images/hero.jpg"],
     locale: "en_US",
     type: "website",
   },
+  robots: isLiveSite ? undefined : { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

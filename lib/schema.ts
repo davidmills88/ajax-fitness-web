@@ -1,15 +1,17 @@
 import {
-  formatFullAddress,
   formatStreetAddress,
   site,
 } from "@/lib/site";
 import { ptFaq } from "@/lib/ptFaq";
 import { trainers } from "@/lib/trainers";
 
+const gymId = `https://${site.domain}/#gym`;
+
 export function localBusinessJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "HealthClub",
+    "@id": gymId,
     name: site.name,
     description: site.description,
     url: `https://${site.domain}`,
@@ -43,13 +45,11 @@ export function localBusinessJsonLd() {
     priceRange: "$$",
     slogan: site.tagline,
     hasMap: site.address.mapsUrl,
-    identifier: formatFullAddress(),
     employee: trainers.map((trainer) => ({
       "@type": "Person",
       name: trainer.name,
       jobTitle: trainer.role,
       url: `https://${site.domain}/personal-training`,
-      telephone: site.phoneHref.replace("tel:", ""),
       worksFor: {
         "@type": "HealthClub",
         name: site.name,
@@ -64,20 +64,7 @@ function placeholdersPath() {
 
 export function personalTrainingJsonLd() {
   const url = `https://${site.domain}/personal-training`;
-  const provider = {
-    "@type": "HealthClub",
-    name: site.name,
-    url: `https://${site.domain}`,
-    telephone: site.phoneHref.replace("tel:", ""),
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: formatStreetAddress(),
-      addressLocality: site.address.city,
-      addressRegion: site.address.region,
-      postalCode: site.address.postalCode,
-      addressCountry: site.address.country,
-    },
-  };
+  const provider = { "@id": gymId };
 
   return {
     "@context": "https://schema.org",

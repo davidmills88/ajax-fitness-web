@@ -4,7 +4,8 @@ import { GlmEmbed } from "@/components/GlmEmbed";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Request a walkthrough",
+  alternates: { canonical: "/tour" },
+  title: "Book a Gym Tour in Aspen",
   description:
     "Come for a walkthrough of Ajax Fitness in Aspen. See the floor and meet the team. Call (970) 670-8974 or request a time.",
 };
